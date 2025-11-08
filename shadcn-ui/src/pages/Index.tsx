@@ -259,7 +259,7 @@ export default function Index() {
             <Card className="p-8 bg-gradient-to-r from-purple-600 to-indigo-600 text-white">
               <div className="flex flex-col md:flex-row items-center justify-between gap-4">
                 <div className="flex-1">
-                  <h1 className="text-3xl md:text-4xl font-bold mb-2">⚖️ Asignación Inteligente de Jueces</h1>
+                  <h1 className="text-3xl md:text-4xl font-bold mb-2">Asignación Inteligente de Jueces</h1>
                   <p className="text-lg opacity-90">Sistema automatizado de selección de jueces de halterofilia</p>
                 </div>
                 <div className="flex gap-3">
