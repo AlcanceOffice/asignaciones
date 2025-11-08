@@ -34,7 +34,7 @@ export default function StatsCards({ stats, loading }: StatsCardsProps) {
 
       <Card className="p-6 hover:shadow-lg transition-shadow">
         <p className="text-sm text-gray-600 mb-2">🔄 Jueces Actualizados</p>
-        <p className="text-3xl font-bold text-red-600">{stats.actualizados}</p>
+        <p className="text-3xl font-bold text-blue-600">{stats.actualizados}</p>
       </Card>
     </div>
   );
