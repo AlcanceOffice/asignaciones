@@ -14,7 +14,7 @@ export default function Index() {
   const { toast } = useToast();
   const [jueces, setJueces] = useState<Juez[]>([]);
   const [campeonatos, setCampeonatos] = useState<Campeonato[]>([]);
-  const [stats, setStats] = useState<Stats>({ total: 0, activos: 0, disponibles: 0 });
+  const [stats, setStats] = useState<Stats>({ total: 0, activos: 0, disponibles: 0, actualizados: 0 });
   const [selectedJueces, setSelectedJueces] = useState<Juez[]>([]);
   const [loading, setLoading] = useState(false);
   const [searching, setSearching] = useState(false);
@@ -64,8 +64,9 @@ export default function Index() {
         const total = juecesMapped.length;
         const activos = juecesMapped.filter(j => j.estado_licencia === true).length;
         const disponibles = juecesMapped.filter(j => j.disponible === true).length;
+        const actualizados = juecesMapped.filter(j => j['estado-juez'] === true).length;
         
-        setStats({ total, activos, disponibles });
+        setStats({ total, activos, disponibles, actualizados });
 
         toast({
           title: '✅ Datos cargados',

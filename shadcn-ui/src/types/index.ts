@@ -34,4 +34,5 @@ export interface Stats {
   total: number;
   activos: number;
   disponibles: number;
+  actualizados: number;
 }
