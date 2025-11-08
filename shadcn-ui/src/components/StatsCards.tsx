@@ -24,7 +24,7 @@ export default function StatsCards({ stats, loading }: StatsCardsProps) {
       
       <Card className="p-6 hover:shadow-lg transition-shadow">
         <p className="text-sm text-gray-600 mb-2">✅ Licencias Activas</p>
-        <p className="text-3xl font-bold text-green-600">{stats.activos}</p>
+        <p className="text-3xl font-bold text-orange-600">{stats.activos}</p>
       </Card>
       
       <Card className="p-6 hover:shadow-lg transition-shadow">
